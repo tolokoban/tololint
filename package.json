@@ -1,0 +1,28 @@
+{
+    "name": "tololint",
+    "version": "0.1.0",
+    "description": "Typescript linter with peculiar rules",
+    "main": "src/index.ts",
+    "scripts": {
+        "start": "deno --sloppy-imports --allow-env --allow-read src/index.ts ../../../OBI/core-web-app/",
+        "test": "deno test"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/tolokoban/tololint.git"
+    },
+    "keywords": [
+        "typescript",
+        "linter"
+    ],
+    "author": "Tolokoban",
+    "license": "GPL-3.0-or-later",
+    "bugs": {
+        "url": "https://github.com/tolokoban/tololint/issues"
+    },
+    "homepage": "https://github.com/tolokoban/tololint#readme",
+    "dependencies": {
+        "@types/node": "^25.5.0",
+        "ts-morph": "^27.0.2"
+    }
+}
